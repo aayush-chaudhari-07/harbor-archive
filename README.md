@@ -9,3 +9,4 @@ Records of Saltmarsh Quay, kept by the harbour clerk until the quay office close
 
 Releases on this repository mark the end of each season's books.
 - Notes revised
+- Spelling checked: Saltmarsh is one word
