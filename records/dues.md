@@ -5,3 +5,4 @@
 - Lamp oil, four barrels, paid in full
 - October: 3 coins per metre, 4 after the 20th
 - New pennants ordered from the sailmaker
+- Fish Quay steps repaired, cost shared with the fishermen
