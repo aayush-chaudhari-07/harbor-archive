@@ -7,3 +7,4 @@
 - New pennants ordered from the sailmaker
 - Fish Quay steps repaired, cost shared with the fishermen
 - Winter closing: gates shut at four
+- Customs house: two desks, one safe, no spare padlock worth mentioning
