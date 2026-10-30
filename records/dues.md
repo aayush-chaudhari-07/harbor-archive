@@ -8,3 +8,4 @@
 - Fish Quay steps repaired, cost shared with the fishermen
 - Winter closing: gates shut at four
 - Customs house: two desks, one safe, no spare padlock worth mentioning
+- Dues heading renamed, contents unchanged
